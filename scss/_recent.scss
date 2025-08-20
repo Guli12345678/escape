@@ -18,6 +18,7 @@
     max-width: 296px;
     max-height: 291px;
     margin-top: 30px;
+    padding: 10px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     p {
       color: gray;
@@ -47,5 +48,31 @@
     flex-direction: row;
     justify-content: space-between;
     margin-top: 10px;
+  }
+
+  @media (max-width: 800px) {
+    margin-top: 300px;
+    margin-bottom: 300px;
+    &__wrapper {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 500px) {
+    margin-bottom: 1230px;
+
+    .recent {
+      margin: 0 auto;
+      padding: 0 12px;
+    }
+
+    .recent__wrapper {
+      grid-template-columns: repeat(1, 1fr);
+      place-items: center;
+    }
+
+    .recent__card {
+      width: 100%;
+    }
   }
 }
